@@ -266,7 +266,8 @@
     },
     {
       "name": "8x8 Work",
-      "id": "8x8.Work"
+      "id": "8x8.Work",
+      "string":"/silent"
     },
     {
       "name": "copyparty",
@@ -8278,7 +8279,8 @@
     },
     {
       "name": "Dell Command | Update",
-      "id": "Dell.CommandUpdate"
+      "id": "Dell.CommandUpdate",
+      "string":"/s"
     },
     {
       "name": "Dell Command | Update for Windows Unive… Dell.CommandUpdate.Universal",
